@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - Penned</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <i class="fas fa-pen-nib"></i>
+                <span>Penned</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="work-blog.html">Work & Blog</a></li>
+                <li><a href="pricing.html" class="active">Pricing</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="#login" class="btn-outline">Log in</a></li>
+                <li><a href="#signup" class="btn-primary">Get started</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Simple, <span class="highlight">transparent pricing</span></h1>
+                <p>Choose the perfect plan for your content needs. No hidden fees, no surprises.</p>
+                <div class="pricing-toggle">
+                    <span>Monthly</span>
+                    <label class="switch">
+                        <input type="checkbox" id="pricing-toggle">
+                        <span class="slider"></span>
+                    </label>
+                    <span>Annual <span class="discount">Save 20%</span></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Cards -->
+    <section class="pricing-detailed">
+        <div class="container">
+            <div class="pricing-cards-detailed">
+                <!-- Starter Plan -->
+                <div class="pricing-card-detailed">
+                    <div class="plan-header">
+                        <h3>Starter</h3>
+                        <p>Perfect for small businesses and startups</p>
+                    </div>
+                    <div class="plan-price">
+                        <span class="currency">$</span>
+                        <span class="amount monthly-price">99</span>
+                        <span class="amount annual-price" style="display: none;">79</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Up to 10,000 words/month</li>
+                        <li><i class="fas fa-check"></i> 48-hour delivery</li>
+                        <li><i class="fas fa-check"></i> 2 revisions included</li>
+                        <li><i class="fas fa-check"></i> Email support</li>
+                        <li><i class="fas fa-check"></i> Basic analytics</li>
+                        <li><i class="fas fa-times"></i> Dedicated account manager</li>
+                        <li><i class="fas fa-times"></i> Priority support</li>
+                        <li><i class="fas fa-times"></i> Custom workflows</li>
+                    </ul>
+                    <button class="btn-outline plan-btn">Choose Starter</button>
+                </div>
+
+                <!-- Professional Plan -->
+                <div class="pricing-card-detailed featured">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="plan-header">
+                        <h3>Professional</h3>
+                        <p>Ideal for growing businesses and agencies</p>
+                    </div>
+                    <div class="plan-price">
+                        <span class="currency">$</span>
+                        <span class="amount monthly-price">299</span>
+                        <span class="amount annual-price" style="display: none;">239</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Up to 50,000 words/month</li>
+                        <li><i class="fas fa-check"></i> 24-hour delivery</li>
+                        <li><i class="fas fa-check"></i> Unlimited revisions</li>
+                        <li><i class="fas fa-check"></i> Priority email & chat support</li>
+                        <li><i class="fas fa-check"></i> Advanced analytics</li>
+                        <li><i class="fas fa-check"></i> Dedicated account manager</li>
+                        <li><i class="fas fa-check"></i> SEO optimization</li>
+                        <li><i class="fas fa-times"></i> Custom workflows</li>
+                    </ul>
+                    <button class="btn-primary plan-btn">Choose Professional</button>
+                </div>
+
+                <!-- Enterprise Plan -->
+                <div class="pricing-card-detailed">
+                    <div class="plan-header">
+                        <h3>Enterprise</h3>
+                        <p>For large organizations with complex needs</p>
+                    </div>
+                    <div class="plan-price">
+                        <span class="currency">$</span>
+                        <span class="amount monthly-price">799</span>
+                        <span class="amount annual-price" style="display: none;">639</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Unlimited words</li>
+                        <li><i class="fas fa-check"></i> Same-day delivery</li>
+                        <li><i class="fas fa-check"></i> Unlimited revisions</li>
+                        <li><i class="fas fa-check"></i> 24/7 phone & chat support</li>
+                        <li><i class="fas fa-check"></i> Custom analytics dashboard</li>
+                        <li><i class="fas fa-check"></i> Dedicated team of writers</li>
+                        <li><i class="fas fa-check"></i> Advanced SEO & optimization</li>
+                        <li><i class="fas fa-check"></i> Custom workflows & integrations</li>
+                    </ul>
+                    <button class="btn-outline plan-btn">Choose Enterprise</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Comparison -->
+    <section class="features-comparison">
+        <div class="container">
+            <h2>Compare all features</h2>
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Features</th>
+                            <th>Starter</th>
+                            <th>Professional</th>
+                            <th>Enterprise</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Monthly word limit</td>
+                            <td>10,000 words</td>
+                            <td>50,000 words</td>
+                            <td>Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td>Delivery time</td>
+                            <td>48 hours</td>
+                            <td>24 hours</td>
+                            <td>Same day</td>
+                        </tr>
+                        <tr>
+                            <td>Revisions</td>
+                            <td>2 included</td>
+                            <td>Unlimited</td>
+                            <td>Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td>Content types</td>
+                            <td>Blog posts, articles</td>
+                            <td>All content types</td>
+                            <td>All content + custom</td>
+                        </tr>
+                        <tr>
+                            <td>SEO optimization</td>
+                            <td><i class="fas fa-times"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Dedicated account manager</td>
+                            <td><i class="fas fa-times"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Custom workflows</td>
+                            <td><i class="fas fa-times"></i></td>
+                            <td><i class="fas fa-times"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>API access</td>
+                            <td><i class="fas fa-times"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="pricing-faq">
+        <div class="container">
+            <h2>Pricing FAQ</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Can I change my plan anytime?</span>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, you can upgrade or downgrade your plan at any time. Changes take effect on your next billing cycle.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What happens if I exceed my word limit?</span>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can purchase additional words at $0.10 per word, or upgrade to a higher plan for better value.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Do you offer refunds?</span>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer a 30-day money-back guarantee if you're not satisfied with our service.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Is there a setup fee?</span>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No setup fees. You only pay the monthly subscription fee for your chosen plan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>Start creating amazing content today</h2>
+            <p>Join thousands of businesses already using Penned to scale their content marketing.</p>
+            <div class="cta-buttons">
+                <a href="#" class="btn-primary">Start free trial</a>
+                <a href="#" class="btn-secondary">Schedule demo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="brand">
+                        <i class="fas fa-pen-nib"></i>
+                        <span>Penned</span>
+                    </div>
+                    <p>The most trusted content writing platform for growing businesses.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <ul>
+                            <li><a href="#">Features</a></li>
+                            <li><a href="pricing.html">Pricing</a></li>
+                            <li><a href="#">Reviews</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#">About</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">API</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Penned. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="pricing.js"></script>
+</body>
+</html>

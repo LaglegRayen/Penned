@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Penned</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <i class="fas fa-pen-nib"></i>
+                <span>Penned</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="work-blog.html">Work & Blog</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="faq.html" class="active">FAQ</a></li>
+                <li><a href="#login" class="btn-outline">Log in</a></li>
+                <li><a href="#signup" class="btn-primary">Get started</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Frequently Asked <span class="highlight">Questions</span></h1>
+                <p>Find answers to common questions about our content writing services.</p>
+                <div class="search-box">
+                    <input type="text" placeholder="Search FAQ..." id="faq-search">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Categories -->
+    <section class="faq-categories">
+        <div class="container">
+            <div class="category-tabs">
+                <button class="category-tab active" data-category="general">General</button>
+                <button class="category-tab" data-category="pricing">Pricing & Billing</button>
+                <button class="category-tab" data-category="service">Service & Quality</button>
+                <button class="category-tab" data-category="technical">Technical</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Content -->
+    <section class="faq-content">
+        <div class="container">
+            <!-- General FAQ -->
+            <div class="faq-category" data-category="general">
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>What is Penned and how does it work?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Penned is a content writing platform that connects businesses with professional writers. You submit your content requests through our dashboard, and our network of expert writers delivers high-quality content within 24-48 hours. We handle everything from blog posts to marketing copy.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>What types of content can you create?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We create all types of content including blog posts, articles, website copy, product descriptions, email campaigns, social media content, whitepapers, case studies, press releases, and more. If it involves writing, we can help.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>How do I get started?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Getting started is simple: 1) Choose your plan, 2) Complete your profile and brand guidelines, 3) Submit your first content request, 4) Our writers get to work and deliver your content within the specified timeframe.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Who are your writers?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Our writers are experienced professionals with expertise in various industries. We carefully vet each writer through a rigorous application process, accepting only the top 3% of applicants. Many have backgrounds in journalism, marketing, and specialized fields.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Can I request specific writers for my projects?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, once you find writers whose style matches your brand, you can request them for future projects. Professional and Enterprise plan users get dedicated account managers who can help coordinate with preferred writers.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pricing FAQ -->
+            <div class="faq-category" data-category="pricing" style="display: none;">
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>How does your pricing work?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We offer simple, transparent monthly subscriptions based on your content needs. Each plan includes a certain number of words per month, with different delivery times and support levels. You can upgrade or downgrade at any time.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>What happens if I exceed my word limit?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>If you exceed your monthly word limit, you can either upgrade to a higher plan or purchase additional words at $0.10 per word. We'll notify you when you're approaching your limit.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Do you offer refunds?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, we offer a 30-day money-back guarantee. If you're not satisfied with our service within the first 30 days, we'll provide a full refund, no questions asked.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Can I cancel my subscription anytime?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Absolutely. You can cancel your subscription at any time from your account dashboard. You'll continue to have access to our services until the end of your current billing period.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Do you offer annual discounts?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, annual subscribers save 20% compared to monthly billing. The discount is automatically applied when you choose annual billing during checkout.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service & Quality FAQ -->
+            <div class="faq-category" data-category="service" style="display: none;">
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>How fast is your delivery?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Delivery times vary by plan: Starter (48 hours), Professional (24 hours), and Enterprise (same day). Rush orders are available for an additional fee if you need content faster.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>What if I'm not happy with the content?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We offer revisions based on your plan (2 for Starter, unlimited for Professional and Enterprise). If you're still not satisfied, we can assign a different writer or provide a refund for that specific piece.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Do you provide SEO-optimized content?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, Professional and Enterprise plans include SEO optimization. Our writers are trained in SEO best practices and can optimize content for your target keywords while maintaining readability and quality.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>How do you ensure content quality?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We have a multi-step quality assurance process: writer selection and training, editorial review, plagiarism checking, and client feedback systems. We continuously monitor performance and provide ongoing training to our writers.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Can you match my brand voice and style?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Absolutely. During onboarding, you'll provide brand guidelines, tone of voice preferences, and sample content. Our writers study these materials to ensure all content matches your brand perfectly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technical FAQ -->
+            <div class="faq-category" data-category="technical" style="display: none;">
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Do you have an API?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, Professional and Enterprise plans include API access. You can integrate Penned with your existing tools and workflows, automate content requests, and receive content directly in your systems.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>What integrations do you support?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We integrate with popular tools like WordPress, HubSpot, Mailchimp, Slack, Trello, and more. Enterprise customers can request custom integrations with their specific tools and platforms.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Is my data secure?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Security is our top priority. We use enterprise-grade encryption, secure data centers, and strict access controls. All writers sign NDAs, and we're SOC 2 Type II compliant.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Can I export my content and data?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, you own all content created for you and can export it at any time. We provide easy export tools in various formats (Word, Google Docs, HTML, etc.).</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Do you offer team collaboration features?</span>
+                            <i class="fas fa-plus"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, you can invite team members to collaborate on projects, leave comments, approve content, and manage workflows. Different permission levels ensure proper access control.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Support -->
+    <section class="contact-support">
+        <div class="container">
+            <div class="support-card">
+                <div class="support-content">
+                    <h2>Still have questions?</h2>
+                    <p>Can't find the answer you're looking for? Our support team is here to help.</p>
+                </div>
+                <div class="support-actions">
+                    <a href="#" class="btn-primary">Contact Support</a>
+                    <a href="#" class="btn-secondary">Schedule Demo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="brand">
+                        <i class="fas fa-pen-nib"></i>
+                        <span>Penned</span>
+                    </div>
+                    <p>The most trusted content writing platform for growing businesses.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <ul>
+                            <li><a href="#">Features</a></li>
+                            <li><a href="pricing.html">Pricing</a></li>
+                            <li><a href="#">Reviews</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#">About</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">API</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Penned. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="faq.js"></script>
+</body>
+</html>
